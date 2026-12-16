@@ -1,48 +1,95 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="Kiprop arap Yego — Quantum, Nanoscience and Engineering" width="100%" />
+  <img src="./profile-banner.svg" alt="Kiprop arap Yego — Founder, Tilil Engineering Group" width="100%" />
 </div>
 
 # Kiprop arap Yego
 
-I work across **quantum technologies, nanoscience, semiconductor engineering and computational systems** — exploring how advances in matter, devices and computation can become engineered systems.
+**Founder · Tilil Engineering Group**
 
-My interests connect fundamental structures with practical implementation: from quantum materials and photonic architectures to verifiable software, intelligent infrastructure and tools for engineering complex systems.
+I am building **Tilil Engineering Group** as an independent research and engineering organisation working across advanced technologies — from the physics and materials that make new systems possible to the software, devices and infrastructure that bring them into operation.
 
-## Research and engineering
+Our work is driven by a simple conviction: important technologies should not remain abstractions. They should be understood from first principles, engineered with discipline, and developed into systems that can be tested, verified and used.
 
-| Area | Focus |
+---
+
+## The Tilil research and engineering programme
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### Quantum technologies
+
+Higher-dimensional quantum systems, quantum information, measurement-only approaches, quantum photonics and architectures for quantum computation.
+
+    </td>
+    <td width="50%" valign="top">
+
+### Nanoscience and advanced materials
+
+Topological matter, engineered heterostructures, nanoscale devices, material interfaces and the physical structures underlying next-generation technologies.
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### Semiconductor and silicon systems
+
+Semiconductor engineering, advanced device architectures, electronic design automation and specialised silicon for computation and inference.
+
+    </td>
+    <td width="50%" valign="top">
+
+### Computational and intelligent infrastructure
+
+Rust-native systems, agentic software, cryptography, verifiable computation and resilient engineering infrastructure.
+
+    </td>
+  </tr>
+</table>
+
+## Selected engineering initiatives
+
+These public repositories provide a view into parts of the engineering programme.
+
+| Initiative | Focus |
 |---|---|
-| **Quantum systems** | Higher-dimensional quantum architectures, measurement-based approaches, quantum photonics and quantum information |
-| **Nanoscience and materials** | Topological matter, engineered heterostructures, nanoscale devices and material–device interfaces |
-| **Semiconductor engineering** | Device architecture, design automation, physical implementation and advanced electronic systems |
-| **Computational systems** | Rust-based infrastructure, agentic systems, cryptography, zero-knowledge methods and verifiable computation |
+| [GIRE](https://github.com/KigHeart/GIRE) | A Rust-based, advisory-first engineering system for electrical distribution intelligence, network modelling and validation. |
+| [AJENTIR](https://github.com/KigHeart/ajentir) | An independent Rust-native runtime for durable, model-agnostic agent coordination and execution. |
+| [Quantum-Resistant Cryptography for Datacentres Summit](https://github.com/KigHeart/post-quantum-security-summit) | A Tilil-led initiative focused on post-quantum security, datacentre systems and critical infrastructure resilience. |
+| [Advanced Inference Silicon Investors Forum](https://github.com/KigHeart/InferenceSiliconWeb) | The web platform for an industry forum examining the future of AI inference silicon. |
 
-## Selected work
+## Questions guiding the work
 
-A selection of public repositories and ongoing technical directions:
+- How can higher-dimensional quantum degrees of freedom become controllable, measurable and useful engineered systems?
+- What material and device architectures can support robust quantum and photonic technologies?
+- How do we build semiconductor and computational infrastructure with greater technical independence?
+- How can intelligent systems operate under explicit authority, verifiable constraints and reliable evidence?
+- How do we translate mathematical and physical insight into reproducible engineering?
 
-- **[GIRE](https://github.com/KigHeart/GIRE)** — engineering software for grid intelligence, network modelling and validation.
-- **[chipDeepQ](https://github.com/KigHeart/chipDeepQ)** — research and engineering directions in quantum-device architectures and photonic structures.
-- **[QALABASH](https://github.com/KigHeart/QALABASH)** — privacy-preserving payment and zero-knowledge system research.
-- **[aQiten](https://github.com/KigHeart/aQiten-)** — cryptographic and verifiable-computation engineering.
-- **[qØnza](https://github.com/KigHeart/qonxa)** — quantum systems design and engineering.
-- **[Ajentir](https://github.com/KigHeart/ajentir)** — Rust-first agentic systems and autonomous workflow infrastructure.
+These are research and development directions, not claims that every question has already been solved.
 
-Repositories evolve; see the profile for the latest public work.
+## How we engineer
 
-## Engineering principles
+- **First principles:** begin with the mathematics, physics and engineering constraints.
+- **Theory into systems:** connect research to models, devices, software and experiments.
+- **Verifiability:** make assumptions, evidence, interfaces and system behaviour inspectable.
+- **Engineering independence:** favour open standards, portable tools and maintainable infrastructure.
+- **Responsible authority:** design consequential systems with explicit boundaries, human accountability and testable controls.
 
-- **Build from first principles.** Understand the mathematics and physical constraints before abstracting them away.
-- **Connect theory to implementation.** A useful idea should have a path toward a model, a device, a system or a reproducible experiment.
-- **Prefer verifiability.** Make assumptions, interfaces, evidence and system behaviour inspectable.
-- **Engineer for independence.** Prioritise open standards, portable tools and systems that can be understood and maintained.
+## About Tilil Engineering Group
 
-## Current direction
+Tilil Engineering Group is being developed as an independent engineering organisation with a long-term focus on advanced research, technology development and systems engineering.
 
-Developing research and engineering capabilities at the intersection of **quantum technologies, advanced materials, semiconductor systems and computational infrastructure**.
+The ambition is to build capabilities that connect fundamental research to practical technology — and to contribute to the infrastructure behind the next generation of computation, materials and engineered systems.
+
+**Founder:** Kiprop arap Yego
+
+**Contact:** [yeqoen@outlook.com](mailto:yeqoen@outlook.com)
 
 ---
 
 <div align="center">
-  <sub>Tilil Engineering Group · Research, systems and engineering</sub>
+  <sub> TILIL ENGINEERING GROUP · RESEARCH · SYSTEMS · ENGINEERING </sub>
 </div>
