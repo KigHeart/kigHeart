@@ -6,24 +6,28 @@
 
 **Founder, Tilil Engineering Group**
 
+[Research domains](#research-domains) · [Selected work](#selected-work) · [Research questions](#research-questions) · [Contact](#contact)
+
 ---
 
 ## Research domains
 
 <div align="center">
-  <img src="./visuals/quantum-systems.svg" width="100%" alt="Quantum systems research illustration" />
-  <img src="./visuals/nanomaterials.svg" width="100%" alt="Nanoscience and advanced materials research illustration" />
-  <img src="./visuals/semiconductor-systems.svg" width="100%" alt="Semiconductor systems engineering illustration" />
+  <img src="./visuals/quantum-systems.svg" width="100%" alt="Quantum systems — qudits, photonics and measurement-only architectures" />
+  <img src="./visuals/nanomaterials.svg" width="100%" alt="Nanoscience and materials — topological matter, heterostructures and nanodevices" />
+  <img src="./visuals/semiconductor-systems.svg" width="100%" alt="Semiconductor systems — device architectures, EDA and inference silicon" />
 </div>
 
-## Selected engineering initiatives
+## Selected work
 
-| Initiative | Focus |
-|---|---|
-| [GIRE](https://github.com/KigHeart/GIRE) | A Rust-based, advisory-first engineering system for electrical distribution intelligence, network modelling and validation. |
-| [AJENTIR](https://github.com/KigHeart/ajentir) | An independent Rust-native runtime for durable, model-agnostic agent coordination and execution. |
-| [Quantum-Resistant Cryptography for Datacentres Summit](https://github.com/KigHeart/post-quantum-security-summit) | A Tilil-led initiative focused on post-quantum security, datacentre systems and critical infrastructure resilience. |
-| [Advanced Inference Silicon Investors Forum](https://github.com/KigHeart/InferenceSiliconWeb) | The web platform for an industry forum examining the future of AI inference silicon. |
+| Project | Area | Focus | Stage |
+|---|---|---|---|
+| [GIRE](https://github.com/KigHeart/GIRE) | Power systems | Rust-based engineering system for distribution-network modelling, validation and analysis. | Engineering workspace |
+| [AJENTIR](https://github.com/KigHeart/ajentir) | Agent systems | Independent Rust-native runtime for durable, model-agnostic agent coordination. | Runtime development |
+| [ChipDeepQ-P7](https://github.com/KigHeart/chipDeepQ) | Quantum photonics | Engineering and simulation workspace for a room-temperature, seven-dimensional photonic qudit processor. | Research and simulation |
+| [aQiten](https://github.com/KigHeart/aQiten-) | Zero-knowledge cryptography | Lattice polynomial-commitment framework and QROM security research. | Specification stage |
+| [Post-Quantum Security Summit](https://github.com/KigHeart/post-quantum-security-summit) | Critical infrastructure | Tilil-led initiative on post-quantum security and datacentre resilience. | Initiative |
+| [Inference Silicon Forum](https://github.com/KigHeart/InferenceSiliconWeb) | Semiconductor systems | Industry forum focused on AI inference silicon. | Platform |
 
 ## Research questions
 
@@ -33,13 +37,11 @@
 - Semiconductor device architectures and backside power delivery.
 - Verifiable computation, post-quantum cryptography and agentic systems.
 
-## About
+## Contact
 
 **Tilil Engineering Group**
 
-**Founder:** Kiprop arap Yego
-
-**Contact:** [yeqoen@outlook.com](mailto:yeqoen@outlook.com)
+[yeqoen@outlook.com](mailto:yeqoen@outlook.com)
 
 ---
 
