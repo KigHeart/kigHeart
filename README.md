@@ -14,7 +14,6 @@
   <img src="./visuals/quantum-systems.svg" width="100%" alt="Quantum systems research illustration" />
   <img src="./visuals/nanomaterials.svg" width="100%" alt="Nanoscience and advanced materials research illustration" />
   <img src="./visuals/semiconductor-systems.svg" width="100%" alt="Semiconductor systems engineering illustration" />
-  <img src="./visuals/computational-infrastructure.svg" width="100%" alt="Computational infrastructure engineering illustration" />
 </div>
 
 ## Selected engineering initiatives
