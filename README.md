@@ -12,43 +12,6 @@ Our work is driven by a simple conviction: important technologies should not rem
 
 ---
 
-## The Tilil research and engineering programme
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### Quantum technologies
-
-Higher-dimensional quantum systems, quantum information, measurement-only approaches, quantum photonics and architectures for quantum computation.
-
-    </td>
-    <td width="50%" valign="top">
-
-### Nanoscience and advanced materials
-
-Topological matter, engineered heterostructures, nanoscale devices, material interfaces and the physical structures underlying next-generation technologies.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### Semiconductor and silicon systems
-
-Semiconductor engineering, advanced device architectures, electronic design automation and specialised silicon for computation and inference.
-
-    </td>
-    <td width="50%" valign="top">
-
-### Computational and intelligent infrastructure
-
-Rust-native systems, agentic software, cryptography, verifiable computation and resilient engineering infrastructure.
-
-    </td>
-  </tr>
-</table>
-
 ## Research domains
 
 <div align="center">
@@ -100,5 +63,5 @@ The ambition is to build capabilities that connect fundamental research to pract
 ---
 
 <div align="center">
-  <sub> TILIL ENGINEERING GROUP · RESEARCH · SYSTEMS · ENGINEERING </sub>
+  <sub>TILIL ENGINEERING GROUP · RESEARCH · SYSTEMS · ENGINEERING</sub>
 </div>
