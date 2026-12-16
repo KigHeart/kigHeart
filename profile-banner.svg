@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Abstract quantum and nanoscience research banner">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#102947"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#368BFF" stop-opacity=".15"/><stop offset=".55" stop-color="#A9D5FF"/><stop offset="1" stop-color="#368BFF" stop-opacity=".2"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#368BFF" stop-opacity=".22"/><stop offset="1" stop-color="#368BFF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="340" fill="url(#bg)"/>
+<circle cx="940" cy="165" r="250" fill="url(#glow)"/>
+<g fill="none" stroke="#A9D5FF" stroke-opacity=".18" stroke-width="1">
+ <path d="M730 35L860 110 990 35 1120 110 990 185 860 110 730 185 860 260 990 185 1120 260"/>
+ <path d="M730 185L860 260 990 335M990 35L990 185 990 335M1120 110L1120 260"/>
+ <path d="M780 85L910 160 1040 85 1170 160M780 235L910 160 1040 235 1170 160"/>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+ <path d="M650 270 C760 270 760 70 870 70 S980 270 1090 270 S1190 70 1260 70"/>
+ <path d="M650 286 C770 286 770 96 870 96 S970 286 1090 286 S1190 96 1260 96" opacity=".55"/>
+ <path d="M650 254 C750 254 750 44 870 44 S990 254 1090 254 S1190 44 1260 44" opacity=".35"/>
+</g>
+<g fill="#A9D5FF">
+ <circle cx="860" cy="110" r="4"/><circle cx="990" cy="185" r="4"/><circle cx="1120" cy="110" r="4"/>
+ <circle cx="860" cy="260" r="3"/><circle cx="990" cy="35" r="3"/>
+</g>
+<path d="M70 65H150" stroke="#368BFF" stroke-width="3"/>
+<text x="70" y="132" fill="#F0F5FF" font-family="Arial, Helvetica, sans-serif" font-size="39" letter-spacing="1.5">KIPROP ARAP YEGO</text>
+<text x="72" y="174" fill="#A9D5FF" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">QUANTUM · NANOSCIENCE · ENGINEERING</text>
+<text x="72" y="230" fill="#F0F5FF" fill-opacity=".72" font-family="Arial, Helvetica, sans-serif" font-size="16">Engineering the frontier of matter, computation and intelligence.</text>
+<text x="72" y="292" fill="#A9D5FF" fill-opacity=".6" font-family="monospace" font-size="11" letter-spacing="2">RESEARCH  /  SYSTEMS  /  COMPUTATION</text>
+</svg>
